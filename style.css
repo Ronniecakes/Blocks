@@ -1,0 +1,71 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+#wrapper{
+    width: 940px;
+    background-color: #FFD9B7;
+    margin: 0px auto;
+    padding: 20px;
+}
+
+
+#logo{
+    min-height: 130px;
+    width: 260px;
+    background-color: #B97A57;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 20px;
+}
+
+#navigation{
+    min-height: 130px;
+    width: 655px;
+    background-color: #FF7F27;
+    display: inline-block;
+    vertical-align: top;
+}
+
+#main_content{
+    min-height: 250px;
+    width: 900px;
+    background-color: #880015;
+    margin: 20px 0px;
+    padding: 20px;
+}
+
+
+#about{
+    min-height: 250px;
+    width: 650px;
+    background-color: #FFAEC9;
+    display: inline-block;
+    vertical-align: top;  
+    margin-right: 50px;
+}
+
+#advertisement{
+    min-height: 200px;
+    width: 155px;
+    background-color: #C8BFE7;
+    display: inline-block;
+    vertical-align: middle; 
+}
+
+
+.sponsors{
+    min-height: 65px;
+    width: 307px;
+    background-color: #FFFF88;
+    display:inline-block;
+    margin-right: 5px;  /* Small spacing between sponsors */
+    box-sizing: border-box;  /* Make sure padding or border won't break width */
+}
+
+.sponsors:last-child {
+    margin-right: 0;  /* No margin on last sponsor */
+}
